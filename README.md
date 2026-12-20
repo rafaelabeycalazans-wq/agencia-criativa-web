@@ -1,69 +1,46 @@
 
-# 🌌 Agência Criativa Web
+# Agência Criativa Web
 
-## 🚀 Sobre o projeto
+Projeto acadêmico desenvolvido durante o curso de
+Desenvolvimento Front-End da EBAC.
 
-Site institucional responsivo desenvolvido
-para o módulo 11 do curso de Front-end da EBAC.
+## Sobre o projeto
 
-A identidade visual foi inspirada no universo
-cósmico, combinando tecnologia, criatividade,
-tons de roxo e azul e efeitos luminosos.
+Website responsivo de uma agência digital fictícia,
+com identidade visual inspirada no universo cósmico.
 
-## 🛠️ Tecnologias utilizadas
+## Tecnologias utilizadas
 
-- HTML5
+- HTML5 semântico
 - CSS3
-- JavaScript
 - Flexbox
 - CSS Grid
+- Metodologia BEM
+- Variáveis CSS
 - Media Queries
-- SVG
-- WebP
+- Git e GitHub
 
-## ✨ Funcionalidades
+## Refatoração do CSS
 
-- Menu de navegação responsivo
-- Banner com temática cósmica
-- Seção Sobre Nós
-- Serviços organizados em CSS Grid
-- Depoimentos de clientes fictícios
-- Formulário de contato demonstrativo
-- Imagens responsivas com srcset
-- Favicon personalizado
-- Efeitos visuais e transições
+O projeto foi atualizado seguindo boas práticas
+de organização e manutenção de código.
 
-## 📱 Responsividade
+- Padronização das classes com BEM.
+- Redução da especificidade dos seletores.
+- Eliminação de regras redundantes.
+- Organização dos estilos por componentes.
+- Centralização das cores com variáveis CSS.
+- Agrupamento das media queries.
+- Preservação da identidade visual e responsividade.
+- Correção de duplicações no HTML.
 
-Projeto testado em três tamanhos de tela:
+## Responsividade
 
-- Celular
-- Tablet
-- Computador
+Layout adaptável para computadores, tablets
+e dispositivos móveis.
 
-## 💻 Como executar
+## Autora
 
-Baixe ou clone o repositório.
-Abra o arquivo index.html no navegador
-ou utilize a extensão Live Server do VS Code.
+Rafaela Calazans dos Santos
 
-## 🎯 Objetivo
-
-Aplicar conceitos de desenvolvimento web,
-design responsivo, acessibilidade e
-organização de interfaces digitais.
-
-## 📝 Observações
-
-Projeto acadêmico com informações fictícias.
-O formulário não realiza envio para um servidor.
-A imagem cósmica foi gerada com IA.
-
-## 👩🏽‍💻 Desenvolvedora
-
-Rafaela Calazans
-
-Estudante de Desenvolvimento Front-end.
-
----
-Desenvolvido para fins educacionais — EBAC.
+Projeto acadêmico — EBAC | 2026
