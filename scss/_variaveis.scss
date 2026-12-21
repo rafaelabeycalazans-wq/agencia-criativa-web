@@ -1,0 +1,38 @@
+// Paleta de cores cósmicas
+$cor-fundo: #0b0719;
+$cor-fundo-alternativo: #100a24;
+$cor-superficie: #21143d;
+$cor-cabecalho: #160e29;
+$cor-roxo: #7c3aed;
+$cor-lilas: #c084fc;
+$cor-ciano: #22d3ee;
+$cor-borda: #51317c;
+$cor-texto: #ffffff;
+$cor-texto-suave: #d8c9f5;
+$cor-texto-secundario: #bdb0df;
+$cor-roxo-claro: #9333ea;
+$cor-menu: #e9d5ff;
+$cor-universo: #421b75;
+$cor-sombra: #7c3aed66;
+$cor-estrelas: #facc15;
+
+// Tipografia
+$fonte-principal: Arial, sans-serif;
+
+// Espaçamentos
+$espacamento: 1rem;
+$espacamento-pequeno: $espacamento * 0.5;
+$espacamento-medio: $espacamento * 1.5;
+$espacamento-grande: $espacamento * 2;
+$espacamento-extra: $espacamento * 3;
+
+// Bordas
+$borda-padrao: 0.1rem;
+$raio-borda: 1rem;
+
+// Transições
+$transicao: 0.3s;
+
+// Responsividade
+$mobile: 48rem;
+$tablet: 64rem;

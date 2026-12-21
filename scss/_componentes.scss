@@ -1,0 +1,214 @@
+@use 'variaveis' as v;
+@use 'mixins' as m;
+
+// Botões
+.botao {
+    @include m.botao-padrao;
+
+    &:hover {
+        transform: translateY(-0.3rem);
+        box-shadow: 0 0 1.5rem v.$cor-roxo;
+    }
+
+    &--envio {
+        border: none;
+        cursor: pointer;
+        font: inherit;
+        font-weight: bold;
+    }
+}
+
+// Seções
+.secao {
+    @include m.espacamento-secao;
+
+    &__subtitulo {
+        color: v.$cor-ciano;
+        font-size: 0.8rem;
+        letter-spacing: 0.2em;
+        font-weight: bold;
+    }
+
+    &__titulo {
+        font-size: clamp(1.8rem, 4vw, 3rem);
+        margin: v.$espacamento 0 v.$espacamento-medio;
+
+        &--compacto {
+            margin: v.$espacamento 0;
+        }
+    }
+
+    &__descricao {
+        color: v.$cor-texto-suave;
+        line-height: 1.8;
+        max-width: 45rem;
+        margin: v.$espacamento auto;
+    }
+}
+
+// Bordas dos cards
+.valores__card,
+.servico-card,
+.depoimento-card,
+.contato-info {
+    @include m.borda-card;
+}
+
+// Configurações compartilhadas
+.valores__card,
+.depoimento-card,
+.contato-info {
+    padding: v.$espacamento-grande;
+    background-color: v.$cor-superficie;
+}
+
+// Cards de valores
+.valores {
+    &__card {
+        flex: 1 1 15rem;
+    }
+
+    &__titulo {
+        color: v.$cor-lilas;
+        font-size: 1.3rem;
+    }
+}
+
+// Cards de serviços
+.servico-card {
+    padding: (v.$espacamento * 2.5) v.$espacamento-medio;
+
+    background: linear-gradient(
+        145deg,
+        v.$cor-superficie,
+        v.$cor-cabecalho
+    );
+
+    transition: v.$transicao;
+
+    &:hover {
+        transform: translateY(-0.5rem);
+        border-color: v.$cor-lilas;
+        box-shadow: 0 0 1.5rem v.$cor-sombra;
+    }
+
+    &__icone {
+        display: block;
+        font-size: 3rem;
+        color: v.$cor-lilas;
+        margin-bottom: v.$espacamento;
+    }
+
+    &__titulo {
+        font-size: 1.3rem;
+        margin-bottom: v.$espacamento;
+    }
+
+    &__texto {
+        color: v.$cor-texto-suave;
+        line-height: 1.7;
+    }
+}
+
+// Cards de depoimentos
+.depoimento-card {
+    text-align: left;
+
+    &__estrelas {
+        color: v.$cor-estrelas;
+        font-size: 1.3rem;
+        letter-spacing: 0.2em;
+        margin-bottom: v.$espacamento;
+    }
+
+    &__citacao {
+        color: v.$cor-texto-suave;
+        font-style: italic;
+        line-height: 1.8;
+        margin-bottom: v.$espacamento-medio;
+    }
+
+    &__nome {
+        color: v.$cor-lilas;
+        margin-bottom: v.$espacamento-pequeno;
+    }
+
+    &__cargo {
+        color: v.$cor-texto-secundario;
+    }
+}
+
+// Informações de contato
+.contato-info {
+    &__titulo {
+        color: v.$cor-lilas;
+        font-size: 1.5rem;
+        margin-bottom: v.$espacamento-grande;
+    }
+
+    &__endereco {
+        font-style: normal;
+    }
+
+    &__texto {
+        color: v.$cor-texto-suave;
+        line-height: 1.8;
+        margin-bottom: v.$espacamento-medio;
+    }
+
+    &__rotulo {
+        color: v.$cor-ciano;
+    }
+
+    &__link {
+        color: v.$cor-lilas;
+        overflow-wrap: anywhere;
+    }
+}
+
+// Formulário
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+
+    &__rotulo {
+        color: v.$cor-menu;
+        font-weight: bold;
+    }
+
+    &__campo {
+        width: 100%;
+        padding: v.$espacamento;
+        background-color: v.$cor-superficie;
+        border: v.$borda-padrao solid v.$cor-borda;
+        border-radius: 0.5rem;
+        color: v.$cor-texto;
+        font: inherit;
+        margin-bottom: 0.8rem;
+
+        &::placeholder {
+            color: v.$cor-texto-secundario;
+        }
+
+        &:focus {
+            outline: 0.15rem solid v.$cor-ciano;
+            border-color: v.$cor-ciano;
+        }
+
+        &--mensagem {
+            resize: vertical;
+        }
+    }
+}
+
+// Responsividade dos componentes
+@include m.responsivo(v.$mobile) {
+    .secao {
+        padding: v.$espacamento-extra 5%;
+    }
+
+    .valores__card {
+        flex: auto;
+    }
+}
